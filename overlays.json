@@ -164,7 +164,7 @@
             "uri": "https://haeruhaeru.github.io/mopimopi/",
             "plaintext_uri": "http://proxy.iinact.com/overlay/mopimopi/",
             "features": [
-                "host_port"
+                "overlay_ws"
             ]
         },
         {
